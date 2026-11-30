@@ -2,6 +2,11 @@
 # 定義補助專區後台的表單。內容存在 subsidy/data/*.json，
 # 下載用的檔案存在 subsidy/files/，主視覺圖片存在 subsidy/img/。
 
+# 存檔時記錄是哪位同事修改（名字和 email 會寫進網站的修改紀錄）
+settings:
+  commit:
+    identity: user
+
 media:
   - name: files
     label: 補助專區檔案
